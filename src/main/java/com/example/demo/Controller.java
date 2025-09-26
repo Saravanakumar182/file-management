@@ -18,7 +18,7 @@ public class Controller {
     @Autowired
     JSONtoXMLService jsoNtoXMLService;
 
-    @PostMapping(value = "/excel" , consumes = "multipart/formdata")
+    @PostMapping(value = "/excel" )
     public void ExcelReader(@RequestParam("file") MultipartFile file) throws Exception {
         readerService.readExcel(file);
     }
